@@ -1,0 +1,19 @@
+﻿{
+    "product":  "OdaBook Mobile",
+    "version":  "1.10.4",
+    "android_version_code":  37,
+    "package":  "tz.sokohuru.odabook.mobile",
+    "channel":  "stable",
+    "compatible_web_api":  "3.20.4",
+    "source_tag":  "v1.10.4",
+    "artifacts":  [
+                      {
+                          "abi":  "arm64-v8a",
+                          "file":  "odabook-mobile-1.10.4-build37-arm64-v8a.apk",
+                          "size":  63697454,
+                          "sha256":  "288ded3d489fe2371630f5e343982ac03dcd43c5660d5f78908c773c0e76c85d",
+                          "package":  "tz.sokohuru.odabook.mobile",
+                          "certificate_sha256":  "fac61745dc0903786fb9ede62a962b399f7348f0bb6f899b8332667591033b9c"
+                      }
+                  ]
+}
