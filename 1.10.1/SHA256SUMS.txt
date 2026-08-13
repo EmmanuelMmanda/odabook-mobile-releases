@@ -1,0 +1,2 @@
+c8f33fd34fd8d016a3eb4dcf7a43bd3419cb22dbfee030a1b4906d5a9cafb474  odabook-mobile-1.10.1-build34-arm64-v8a.apk
+08769461646156c8f3d2cc5b6f23973e1d767c16d9b9ab845ab99e106f71383c  odabook-mobile-1.10.1-build34-armeabi-v7a.apk
