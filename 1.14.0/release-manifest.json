@@ -1,0 +1,28 @@
+{
+  "version": "1.14.0",
+  "android_version_code": 70,
+  "channel": "stable",
+  "title": {
+    "en": "Offline kernel hardening and signed Android release",
+    "sw": "Kuimarisha mfumo wa offline na toleo la Android lililosainiwa"
+  },
+  "notes": {
+    "en": "Adds durable local schema negotiation, bounded retry behavior, and offline-compatible catalogue fallbacks. The staged full-parity sync protocol remains disabled pending encryption and physical-device certification.",
+    "sw": "Inaongeza maelewano ya schema ya ndani, majaribio yenye mipaka, na akiba ya katalogi kwa matumizi bila intaneti. Usawazishaji kamili bado umezimwa hadi usimbaji na majaribio ya vifaa halisi yakamilike."
+  },
+  "published_at": "2026-08-31T16:00:00+03:00",
+  "minimum_supported_version_code": 1,
+  "rollout_percentage": 100,
+  "source_tag": "v1.14.0",
+  "source_commit": "4c226fb3d551934e9994c2ff7ee8ea5a7f88ee4c",
+  "artifacts": {
+    "universal": {
+      "url": "https://github.com/EmmanuelMmanda/odabook-mobile-releases/releases/download/v1.14.0/odabook-mobile-1.14.0-build70-universal.apk",
+      "package": "tz.sokohuru.odabook.mobile",
+      "abi": "arm64-v8a,armeabi-v7a",
+      "size": 84954843,
+      "sha256": "38a7686d4d3932d6aa74c5f1ab67568ea27ff6a47e811de431e95548157ee293",
+      "certificate_sha256": "0bd82defe084c84b848e9aa313af2a92bb645c1c9cd17cce3140a41d538e44b3"
+    }
+  }
+}

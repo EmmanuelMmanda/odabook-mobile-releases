@@ -1,0 +1,32 @@
+name: Publish OdaBook Mobile Release
+
+on:
+  push:
+    tags:
+      - 'v*.*.*'
+
+permissions:
+  contents: write
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out release artifacts
+        uses: actions/checkout@v4
+
+      - name: Publish tagged release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          test -f "${GITHUB_REF_NAME#v}/release-manifest.json"
+          test -f "${GITHUB_REF_NAME#v}/SHA256SUMS.txt"
+          test -f "${GITHUB_REF_NAME#v}/release-notes.md"
+          gh release create "$GITHUB_REF_NAME" \
+            "${GITHUB_REF_NAME#v}"/*.apk \
+            "${GITHUB_REF_NAME#v}/SHA256SUMS.txt" \
+            "${GITHUB_REF_NAME#v}/release-manifest.json" \
+            "${GITHUB_REF_NAME#v}/release-notes.md" \
+            --title "OdaBook Mobile ${GITHUB_REF_NAME#v}" \
+            --notes-file "${GITHUB_REF_NAME#v}/release-notes.md" \
+            --verify-tag
