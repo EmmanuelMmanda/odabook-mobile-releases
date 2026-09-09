@@ -1,0 +1,28 @@
+{
+  "version": "1.15.7",
+  "android_version_code": 78,
+  "channel": "stable",
+  "title": {
+    "en": "Shared printer reliability and offline synchronization maintenance release",
+    "sw": "Toleo la matengenezo la uaminifu wa printa za pamoja na usawazishaji wa nje ya mtandao"
+  },
+  "notes": {
+    "en": "Includes the verified shared-printer transport and routing improvements, receipt print feedback, printer failure handling, queue-state corrections, and synchronization accuracy fixes. This build preserves the existing encrypted local database, activation, drafts, pending operations, and printer settings during an in-place update.",
+    "sw": "Inarekebisha hitilafu iliyoripotiwa moja kwa moja: kazi ya uchapishaji iliyokwama au kushindwa (mfano printa imeisha karatasi wakati wa jaribio la kuchapisha) ilikuwa ikizuia kimya kimya masasisho ya programu, kufuta taarifa za ndani, na kubadilisha akaunti -- bila ujumbe wa hitilafu kutaja uchapishaji. Ukaguzi kamili wa kila mahali programu inahesabu 'kazi inayosubiri kusawazishwa' uligundua na kurekebisha masuala mengine mawili yanayohusiana, pamoja na skrini 20 zilizokuwa hazina tafsiri (Upatanisho, Usajili wa Biashara, POS, na nyingine) sasa zinaonyesha maneno halisi badala ya funguo za tafsiri ghafi, na ukaguzi wa kiotomatiki umeongezwa ili hili lisitokee tena kimya kimya."
+  },
+  "published_at": "2026-09-09T00:00:00+03:00",
+  "minimum_supported_version_code": 1,
+  "rollout_percentage": 100,
+  "source_tag": "v1.15.7",
+  "source_commit": "cf09325270e353473f06790717675bb9040bfb81",
+  "artifacts": {
+    "universal": {
+      "url": "https://github.com/EmmanuelMmanda/odabook-mobile-releases/releases/download/v1.15.7/odabook-mobile-1.15.7-build78-universal.apk",
+      "package": "tz.sokohuru.odabook.mobile",
+      "abi": "armeabi-v7a,arm64-v8a,x86,x86_64",
+      "size": 169090227,
+      "sha256": "7915aadf91de5ba018896028d532dc597826e1d5ba55b1bd4c05210760b2a859",
+      "certificate_sha256": "0bd82defe084c84b848e9aa313af2a92bb645c1c9cd17cce3140a41d538e44b3"
+    }
+  }
+}
